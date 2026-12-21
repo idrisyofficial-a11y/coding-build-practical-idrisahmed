@@ -22,3 +22,21 @@ This repository contains my work for the Coding and Build Practical Examination.
 - Calculates total with sum() and average with total / 3.
 - Uses a function calculate_grade() with if/elif/else to assign grade: 80+ = A, 60+ = B, 50+ = C, below 50 = D.
 - Displays formatted summary with name, marks, total, average, and grade.
+
+
+## Task 4: Final Review and Testing
+- Tested hello.py - prints greeting correctly.
+- Tested calculator.py - tested with 10 and 5, and with 0 for division check. All operations work.
+- Tested marks_grader.py - tested with valid marks (80, 70, 60) and invalid marks (-5, 120). Invalid marks ask again correctly.
+- All programs run without errors.
+
+## How to Run
+1. Download or clone this repository.
+2. Run any file with: python hello.py / python calculator.py / python marks_grader.py
+3. Follow the on-screen prompts to enter input.
+
+## What I Learned
+- How to use variables, data types, input() and print().
+- How to use if/elif/else, for loops, and while loops.
+- How to use lists and functions.
+- How to use GitHub for version control with meaningful commit messages.
