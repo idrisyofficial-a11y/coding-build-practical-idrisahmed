@@ -36,6 +36,15 @@ This repository contains my work for the Coding and Build Practical Examination.
 3. Follow the on-screen prompts to enter input.
 
 ## What I Learned
+## Task 4: Vibe Coding - Task Reminder Application
+- File: task_reminder.py
+- AI Tool Used: Meta AI
+- Original Prompt: "Create a beginner-friendly Python program for a Task Reminder App. It should ask the user to enter at least three tasks, store them in a list, and display them in a numbered list. Use comments and explain the main parts."
+- The program uses a list to store tasks and a while loop to keep asking until user types 'done', and a for loop to display numbered tasks.
+- Code Review: I checked the AI code. It used a list correctly and a loop correctly. I understood that tasks.append() adds to the list and the for loop prints with numbering.
+- Improvement Made: The original AI code allowed empty tasks if user just pressed Enter. I added a check: if task.strip() == "" then show "Task cannot be empty!" and ask again. I also added a check to ensure at least 3 tasks before allowing 'done'.
+- Test 1: Input: Buy books, Do homework, Clean room, done -> Output: 1. Buy books 2. Do homework 3. Clean room, Total tasks: 3 - PASSED
+- Test 2: Input: (press Enter empty), Study, Play, Read, done -> Output: "Task cannot be empty!" then list shows 3 tasks - PASSED
 - How to use variables, data types, input() and print().
 - How to use if/elif/else, for loops, and while loops.
 - How to use lists and functions.
