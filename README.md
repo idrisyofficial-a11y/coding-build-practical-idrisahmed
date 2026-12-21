@@ -54,6 +54,12 @@ This repository contains my work for the Coding and Build Practical Examination.
 - File: learner_score_manager.py
 - Collects 3 learner names and scores using input() and float().
 - Stores names and scores in Python lists.
+- ## Task 3: Debugging and Correction
+- File: debugging_task.py
+- Error 1: Inputs were strings, fixed by using int(input()) for both numbers.
+- Error 2: Used = instead of == in if condition, fixed to if total % 2 == 0:
+- Error 3: Indentation error on print under else:, fixed by indenting correctly.
+- Test: Input 5 and 3 -> total 8 -> "The total is even" - PASS
 - Uses function get_result(score) with return to give Pass / Needs improvement.
 - Uses loop to process and display all learners.
 - Calculates class average and displays Pass if average >= 50 else Needs improvement.
