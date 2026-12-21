@@ -5,13 +5,14 @@
 This repository contains my work for the Coding and Build Practical Examination. It includes a beginner Python program and demonstrates version control using GitHub.
 
 
-## Task 2: Calculator Program
-- File: calculator.py
-- Uses input() to get two numbers from the user.
-- Converts input from string to float using float().
-- Performs addition (+), subtraction (-), multiplication (*), division (/), and modulus (%).
-- Displays results with formatted print() statements showing variable names and operators.
-
+## Task 2: Learner Score Manager
+- File: learner_score_manager.py
+- Collects 3 learner names and scores using input() and float().
+- Stores names and scores in Python lists.
+- Uses function get_result(score) with return to give Pass / Needs improvement.
+- Uses loop to process and display all learners.
+- Calculates class average and displays Pass if average >= 50 else Needs improvement.
+- Validates scores 0-100, asks to re-enter if invalid.
 
 ## Task 3: Marks Grader Application
 - File: marks_grader.py
