@@ -49,3 +49,11 @@ This repository contains my work for the Coding and Build Practical Examination.
 - How to use if/elif/else, for loops, and while loops.
 - How to use lists and functions.
 - How to use GitHub for version control with meaningful commit messages.
+- ## Task 2: Learner Score Manager
+- File: learner_score_manager.py
+- Collects 3 learner names and scores using input() and float().
+- Stores names and scores in Python lists.
+- Uses function get_result(score) with return to give Pass / Needs improvement.
+- Uses loop to process and display all learners.
+- Calculates class average and displays Pass if average >= 50 else Needs improvement.
+- Validates scores 0-100, asks to re-enter if invalid.
